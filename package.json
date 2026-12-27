@@ -6,20 +6,39 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "contract:emit": "prisma contract emit"
   },
   "dependencies": {
+    "@clerk/nextjs": "^7.15.3",
+    "@prisma/orm-family-sql": "8.0.0-rc.29",
+    "@prisma/orm-framework": "8.0.0-rc.29",
+    "@prisma/orm-postgres": "8.0.0-rc.29",
+    "@prisma/orm-target-postgres": "8.0.0-rc.29",
+    "@prisma/orm-toolchain": "8.0.0-rc.29",
+    "@types/pg": "^8.23.1",
+    "axios": "^1.23.0",
+    "cloudinary": "^2.12.0",
+    "dayjs": "^1.11.23",
+    "dotenv": "^18.0.10",
+    "filesize": "^11.0.40",
+    "lucide-react": "^1.96.0",
     "next": "16.5.3",
+    "next-cloudinary": "^7.1.2",
+    "pg": "^8.23.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "daisyui": "^5.8.3",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "prisma": "8.0.0-rc.45",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }

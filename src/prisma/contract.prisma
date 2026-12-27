@@ -1,0 +1,17 @@
+// use prisma-8
+capabilities {
+  +postgres18
+  +postgresDriver
+}
+
+model Video {
+  id             String   @id @onCreate(uuid())
+  title          String
+  description    String?
+  publicId       String
+  originalSize   String
+  compressedSize String
+  duration       Float
+  createdAt      DateTime @onCreate(now())
+  updatedAt      DateTime @onUpdate(now()) @onCreate(now())
+}

@@ -1,0 +1,7 @@
+1. **Prisma:** An ORM toolkit that helps developers define, manage, and interact with databases.
+
+2. **Prisma Schema:** Defines the structure of your data, including models, fields, and relationships.
+
+3. **Prisma Migrate:** Converts schema changes into SQL migrations and applies them to the actual database.
+
+4. **Prisma Client:** A generated, type-safe API that allows application code to query and modify database records.
