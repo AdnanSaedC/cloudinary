@@ -17,4 +17,17 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+const nextConfigWithRedirects: NextConfig = {
+  ...nextConfig,
+  async redirects() {
+    return [
+      {
+        source: "/",
+        destination: "/home",
+        permanent: false,
+      },
+    ];
+  },
+};
+
+export default nextConfigWithRedirects;

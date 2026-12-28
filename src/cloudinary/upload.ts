@@ -32,7 +32,10 @@ export const upload = async (file: File, parameter: any) => {
                 // when it finish doing its task it will call any one opfg the function
                 (error, result) => {
                     if (error) reject(error)
-                    else resolve(result)
+                    else {
+                        if (result) resolve(result)
+                        else reject(new Error('Cloudinary upload returned no result'))
+                    }
                     //its like resolve the result which is promise
                 }
             )
